@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Material3 AppCompat theme for AppCompatActivity -->
+    <style name="Theme.Exp3" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize colors if needed -->
+    </style>
+
+</resources>

@@ -1,0 +1,22 @@
+package com.example.exp3
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.widget.Toast
+import androidx.fragment.app.Fragment
+
+class FragmentTwo : Fragment() {
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View? {
+
+        Toast.makeText(requireContext(), "Fragment Two Loaded", Toast.LENGTH_SHORT).show()
+
+        return inflater.inflate(R.layout.fragment_two, container, false)
+    }
+}
